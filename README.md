@@ -2,6 +2,16 @@
 
 PHP interfaces between the kernel and the domain modules.
 
+The PHP interfaces between the kernel (tier 1) and the domain modules (tier 2). A domain module requires this
+package and nothing else of the platform.
+
+| Interface | Purpose |
+| --------- | ------- |
+| `OxidNova\KernelContracts\Module` | A domain module registers its services and its migrations with the kernel |
+
+An interface of this package has the tag `@api`: its callers are in other packages, so the dead-code gate of
+this package does not see them. The kernel is the production caller of each interface.
+
 ## Development
 
 Docker is the only tool that the host needs.

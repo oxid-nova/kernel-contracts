@@ -10,7 +10,8 @@
         }
     ],
     "require": {
-        "php": "^8.4"
+        "php": "^8.4",
+        "symfony/dependency-injection": "^7.4 || ^8.0"
     },
     "require-dev": {
         "oxid-nova/quality": "^1.0"
