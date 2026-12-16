@@ -24,8 +24,8 @@ interface Module
     public function registerServices(ContainerBuilder $container): void;
 
     /**
-     * The database migrations of the module. The runtime runs them at container start, after the
-     * migrations of the kernel.
+     * The database migrations of the module. Each migration class extends Migration. The runtime runs the
+     * migrations at container start.
      *
      * @return array<string, string> PHP namespace of the migration classes => directory that holds them
      */
