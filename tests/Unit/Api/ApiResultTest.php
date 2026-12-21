@@ -11,7 +11,7 @@ final class ApiResultTest extends TestCase
 {
     public function testFoundResourceHasStatus200AndTheBody(): void
     {
-        $result = ApiResult::ok(['sku' => 'A-1']);
+        $result = ApiResult::found(['sku' => 'A-1']);
 
         self::assertSame(200, $result->status);
         self::assertSame(['sku' => 'A-1'], $result->body);

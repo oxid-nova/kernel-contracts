@@ -24,6 +24,14 @@ interface Module
     public function registerServices(ContainerBuilder $container): void;
 
     /**
+     * The operations of the public API that the module implements. Each service is an Api\ApiOperation that
+     * "registerServices" added to the container. An operation that no module names answers 501.
+     *
+     * @return array<string, string> operationId of the OpenAPI file => ID of the service
+     */
+    public function apiOperations(): array;
+
+    /**
      * The database migrations of the module. Each migration class extends Migration. The runtime runs the
      * migrations at container start.
      *
