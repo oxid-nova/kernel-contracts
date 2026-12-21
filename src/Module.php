@@ -20,6 +20,8 @@ interface Module
     /**
      * Adds the services of the module to the container of the runtime. The module interface of the module,
      * through which other modules call it, is one of these services.
+     * The container has the database connection of the runtime as the service "Doctrine\DBAL\Connection"
+     * and the event recorder as the service "OxidNova\KernelContracts\EventRecorder".
      */
     public function registerServices(ContainerBuilder $container): void;
 
